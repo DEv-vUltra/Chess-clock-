@@ -4,7 +4,8 @@
 
 A two-player chess clock that shows **MM:SS** and counts down independently for each player, built entirely from **CMOS 4000-series / 74HC logic ICs** — no microcontroller and no firmware. The time base is a **quartz crystal**, so timekeeping accuracy is in the range of tens of ppm.
 
-![Finished chess clock showing 09:49 on one side and 09:08 on the other](Images/Product-photo.jpg)
+<img width="2048" height="921" alt="image" src="https://github.com/user-attachments/assets/b85473fc-5395-47cf-9c99-9d93aabebacb" />
+
 
 _The finished clock: the PCB sits in a 3D-printed enclosure, with four 7-segment displays per player showing MM:SS._
 
