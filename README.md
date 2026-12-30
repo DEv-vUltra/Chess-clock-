@@ -153,5 +153,6 @@ The full list is in [`BOM.csv`](BOM.csv).
 
 ## 7. Author and License
 
-- Author: House — [github.com/DEv-vUltra](https://github.com/DEv-vUltra)
+- Author: Quang Vũ — [github.com/DEv-vUltra](https://github.com/DEv-vUltra)
+- Co-Author: Đan Huy - [github.com/DanHuyhcmus-embedded](https://github.com/DanHuyhcmus-embedded).
 - License: [BSD 2-Clause](LICENSE)
